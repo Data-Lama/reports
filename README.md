@@ -1,3 +1,12 @@
+<p align="center"><img src="assets/banner.svg" alt="Website for the weekly COVID-19 mobility reports" width="100%"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/status-archived%2C%202020-000000?style=flat-square" alt="status: archived, 2020">
+<img src="https://img.shields.io/badge/code-React-000000?style=flat-square" alt="code: React">
+</p>
+
+The website that published Data-Lama's weekly COVID-19 mobility reports: the current national report on the front page and the archive of earlier reports (`public/historic_reports.json`). The report PDFs themselves live in [COVID-reports](https://github.com/Data-Lama/COVID-reports); the pipeline that drafted them is [covid_geoinsights_pipeline](https://github.com/Data-Lama/covid_geoinsights_pipeline).
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Rutas de URL:
@@ -56,3 +65,15 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/de
 ### `npm run build` fails to minify
 
 This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+
+## Papers
+
+- González-Casabianca, Feged, Ángel, Corredor (2020). Reporte de situación: movilidad y COVID-19 en Colombia (Situation report: mobility and COVID-19 in Colombia). SSRN working paper [3621769](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3621769)
+- Isaza Villamizar, González-Casabianca, Herrera, Rodríguez-Barraquer, Ángel, Corredor, Feged-Rivadeneira (2020). Políticas públicas, grandes datos, teoría de redes y COVID-19. *Desafíos* 32(2). [doi:10.12804/revistas.urosario.edu.co/desafios/a.9205](https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.9205)
+
+---
+
+Data-Lama: Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)), Andrea Parra ([@ap3rg](https://github.com/ap3rg)) and Alejandro Feged-Rivadeneira ([@alejandrofeged](https://github.com/alejandrofeged)), with contributions from [@ChaosDonkey06](https://github.com/ChaosDonkey06) and [@samueltof](https://github.com/samueltof).
+
+<p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
+<p align="center">Part of <a href="https://github.com/Data-Lama">Data-Lama</a>, geographical intelligence pipelines.</p>
